@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Nordic-inspired ornamental banner</title>
+  <desc id="desc">Antique-gold solar geometry and botanical linework on a restrained navy or ivory field.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F7F1E6"/><stop offset=".52" stop-color="#E3E9E5"/><stop offset="1" stop-color="#F5EEDF"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9B713F"/><stop offset=".55" stop-color="#B58A4D"/><stop offset="1" stop-color="#765638"/>
+    </linearGradient>
+    <radialGradient id="ambient">
+      <stop offset="0" stop-color="#D3A85F" stop-opacity=".19"/><stop offset="1" stop-color="#D3A85F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sun" cx="40%" cy="34%" r="72%">
+      <stop offset="0" stop-color="#9B713F"/><stop offset=".58" stop-color="#B58A4D"/><stop offset="1" stop-color="#765638"/>
+    </radialGradient>
+    
+  </defs>
+  <rect width="1600" height="420" fill="url(#background)"/>
+  <rect x="1" y="1" width="1598" height="418" fill="none" stroke="#9B713F" stroke-opacity=".10"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="1.15" opacity=".78">
+    <path d="M56 36 H770 M830 36 H1544 M56 384 H770 M830 384 H1544"/>
+    <path d="M36 58 C36 45 45 36 58 36 M36 58 V362 C36 375 45 384 58 384"/>
+    <path d="M1564 58 C1564 45 1555 36 1542 36 M1564 58 V362 C1564 375 1555 384 1542 384"/>
+    <path d="M36 76 C48 76 55 69 55 57 M1564 76 C1552 76 1545 69 1545 57"/>
+    <path d="M36 344 C48 344 55 351 55 363 M1564 344 C1552 344 1545 351 1545 363"/>
+  </g>
+  <g fill="none" stroke="url(#gold)" stroke-width="1.4">
+    <path d="M790 36 L800 26 L810 36 L800 46 Z M790 384 L800 374 L810 384 L800 394 Z"/>
+  </g>
+  <circle cx="238" cy="210" r="205" fill="url(#ambient)"/>
+  <g fill="none" stroke="url(#gold)">
+    <circle cx="238" cy="210" r="174" stroke-width="1.35" opacity=".52"/>
+    <circle cx="238" cy="210" r="160" stroke-width="1" opacity=".38"/>
+    <circle cx="238" cy="210" r="145" stroke-width="1.5" opacity=".74"/>
+    <circle cx="238" cy="210" r="112" stroke-width=".85" opacity=".34"/>
+    <circle cx="238" cy="210" r="94" stroke-width="1.1" opacity=".64"/>
+    <circle cx="238" cy="210" r="68" stroke-width=".7" opacity=".3"/>
+  </g>
+  <path d="M238.0 112.0L238.0 75.0 M257.1 113.9L261.2 93.3 M275.5 119.5L283.5 100.1 M292.4 128.5L304.1 111.1 M307.3 140.7L333.5 114.5 M319.5 155.6L336.9 143.9 M328.5 172.5L347.9 164.5 M334.1 190.9L354.7 186.8 M336.0 210.0L373.0 210.0 M334.1 229.1L354.7 233.2 M328.5 247.5L347.9 255.5 M319.5 264.4L336.9 276.1 M307.3 279.3L333.5 305.5 M292.4 291.5L304.1 308.9 M275.5 300.5L283.5 319.9 M257.1 306.1L261.2 326.7 M238.0 308.0L238.0 345.0 M218.9 306.1L214.8 326.7 M200.5 300.5L192.5 319.9 M183.6 291.5L171.9 308.9 M168.7 279.3L142.5 305.5 M156.5 264.4L139.1 276.1 M147.5 247.5L128.1 255.5 M141.9 229.1L121.3 233.2 M140.0 210.0L103.0 210.0 M141.9 190.9L121.3 186.8 M147.5 172.5L128.1 164.5 M156.5 155.6L139.1 143.9 M168.7 140.7L142.5 114.5 M183.6 128.5L171.9 111.1 M200.5 119.5L192.5 100.1 M218.9 113.9L214.8 93.3" fill="none" stroke="url(#gold)" stroke-width="1.1" opacity=".58"/>
+  <circle cx="238" cy="210" r="55" fill="url(#sun)" stroke="#9B713F" stroke-width="1.2" stroke-opacity=".8"/>
+  <circle cx="238" cy="210" r="47" fill="none" stroke="#43515A" stroke-opacity=".22" stroke-width=".8"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="1" opacity=".35">
+    <path d="M442 22 C520 95 520 320 442 398 M468 22 C545 96 545 320 468 398" />
+    <path d="M112 8 C42 72 42 348 112 412 M1488 8 C1558 72 1558 348 1488 412"/>
+  </g>
+  <g fill="#9B713F" opacity=".72">
+    <circle cx="580" cy="112" r="1.8"/><circle cx="650" cy="316" r="1.6"/>
+    <circle cx="1035" cy="104" r="1.6"/><circle cx="1290" cy="318" r="1.8"/>
+    <circle cx="1458" cy="112" r="1.6"/>
+  </g>
+  <g fill="none" stroke="url(#gold)" stroke-width="1.1" opacity=".72">
+    <path d="M590 210 L600 200 L610 210 L600 220 Z M1262 210 L1270 202 L1278 210 L1270 218 Z" opacity=".7"/>
+  </g>
+  <g fill="none" stroke="url(#gold)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".76">
+    <path d="M1460 344 C1435 294 1450 250 1480 213 C1511 174 1515 132 1490 82"/>
+    <path d="M1460 344 C1498 312 1528 275 1538 228"/>
+    <path d="M1480 213 C1445 205 1427 180 1438 150 C1461 160 1474 183 1480 213 Z"/>
+    <path d="M1503 165 C1532 145 1541 115 1527 88 C1506 106 1499 136 1503 165 Z"/>
+    <path d="M1462 285 C1428 273 1414 247 1428 221 C1450 235 1461 257 1462 285 Z"/>
+    <path d="M1528 274 C1560 263 1575 237 1564 211 C1542 224 1530 247 1528 274 Z"/>
+    <path d="M1480 213 C1460 190 1448 171 1438 150 M1503 165 C1512 137 1519 113 1527 88"/>
+    <path d="M1462 285 C1450 263 1439 243 1428 221 M1528 274 C1540 249 1553 229 1564 211"/>
+  </g>
+  <g fill="none" stroke="url(#gold)" stroke-width=".75" opacity=".4">
+    <path d="M1490 82 C1534 28 1548 20 1560 18 M1460 344 C1500 382 1530 391 1560 398"/>
+    <path d="M1438 150 C1416 119 1415 90 1422 68"/>
+  </g>
+  <g fill="#9B713F" opacity=".78">
+    <circle cx="1530" cy="80" r="1.6"/><circle cx="1408" cy="335" r="1.6"/>
+    <circle cx="690" cy="74" r="1.4"/><circle cx="1180" cy="348" r="1.4"/>
+  </g>
+</svg>
