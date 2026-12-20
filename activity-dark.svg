@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="313" viewBox="0 0 1600 313" role="img">
-<title>Active days through 2026-12-20 · One golden sun per active date</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="313" viewBox="0 0 1600 313" role="img" aria-labelledby="title dates">
+<title id="title">Active days through 2026-12-20 · One golden sun per active date</title>
+<desc id="dates">Active dates: 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20.</desc>
 <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#061521"/><stop offset=".52" stop-color="#10293A"/><stop offset="1" stop-color="#071724"/>
