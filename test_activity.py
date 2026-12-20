@@ -54,6 +54,14 @@ class Activity(unittest.TestCase):
             titles = [e.text for e in ET.fromstring(svg).findall(".//{*}rect/{*}title")]
             self.assertEqual(titles, ["2026-12-31", "2027-01-02"])
 
+    def test_standalone_image_describes_dates_without_hover(self):
+        for theme in ("light", "dark"):
+            root = ET.fromstring(render({START, END}, END, theme))
+            self.assertEqual(root.findtext("{*}desc"), "Active dates: 2026-12-31, 2027-01-02.")
+            self.assertEqual(root.get("aria-labelledby"), "title dates")
+            self.assertEqual(root.find("{*}desc").get("id"), "dates")
+            self.assertEqual(root.find("{*}title").get("id"), "title")
+
     def test_leap_day_and_previous_year_are_preserved(self):
         leap = date(2028, 2, 29)
         old = date(2025, 1, 1)

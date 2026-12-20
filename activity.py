@@ -19,12 +19,16 @@ query($from: DateTime!, $to: DateTime!) {
 ACTIVE = {"FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"}
 
 
+class CalendarError(ValueError):
+    """Only our fixed diagnostics may appear in public logs."""
+
+
 def active_days(response, start, end, previous=()):
     if response.get("errors"):
-        raise ValueError("Incomplete response")
+        raise CalendarError("Incomplete response")
     viewer = response["data"]["viewer"]
     if viewer["login"] != "Hverdagsblik":
-        raise ValueError("Unexpected account")
+        raise CalendarError("Unexpected account")
     weeks = viewer["contributionsCollection"]["contributionCalendar"]["weeks"]
     seen, active = set(), set()
     for week in weeks:
@@ -32,14 +36,14 @@ def active_days(response, start, end, previous=()):
             day = date.fromisoformat(cell["date"])
             level = cell["contributionLevel"]
             if day in seen or (level != "NONE" and level not in ACTIVE):
-                raise ValueError("Unrecognised calendar")
+                raise CalendarError("Unrecognised calendar")
             seen.add(day)
             if start <= day <= end and level in ACTIVE:
                 active.add(day)
     if any(start + timedelta(days=i) not in seen for i in range((end - start).days + 1)):
-        raise ValueError("Calendar gap")
+        raise CalendarError("Calendar gap")
     if any(day >= start and day not in active for day in previous):
-        raise ValueError("Previously observed activity is missing")
+        raise CalendarError("Previously observed activity is missing")
     return active.union(previous)
 
 
@@ -52,7 +56,7 @@ def fetch(start, now):
                        "Content-Type": "application/json"})
     with urlopen(request, timeout=25) as result:
         if result.headers.get("X-OAuth-Scopes", "").strip() != "read:user":
-            raise ValueError("Expected read:user only")
+            raise CalendarError("Expected read:user only")
         return json.load(result)
 
 
@@ -68,8 +72,9 @@ def render(days, end, theme):
     rows = (end.year - first.year) * 12 + end.month - first.month + 1
     height = 266 + rows * 47
     bottom = height - 36
-    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="{height}" viewBox="0 0 1600 {height}" role="img">
-<title>Active days through {end.isoformat()} · One golden sun per active date</title>
+    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="{height}" viewBox="0 0 1600 {height}" role="img" aria-labelledby="title dates">
+<title id="title">Active days through {end.isoformat()} · One golden sun per active date</title>
+<desc id="dates">Active dates: {", ".join(map(str, sorted(days)))}.</desc>
 {defs}
 <rect width="1600" height="{height}" fill="url(#background)"/>
 <rect x="1" y="1" width="1598" height="{height-2}" fill="none" stroke="{ink}" stroke-opacity=".10"/>
@@ -126,6 +131,6 @@ if __name__ == "__main__":
         dates = active_days(fetch(start, now), start, end, previous)
     except Exception as error:
         # Never print provider responses or request details to a public job log.
-        message = type(error).__name__
+        message = str(error) if isinstance(error, CalendarError) else type(error).__name__
         raise SystemExit(f"Calendar refresh stopped: {message}") from None
     publish(dates, end)
