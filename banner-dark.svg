@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
-  <title id="title">Nordic-inspired ornamental banner</title>
+  <title id="title">Hverdagsblik · Software &amp; Law</title>
   <desc id="desc">Antique-gold solar geometry and botanical linework on a restrained navy or ivory field.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
@@ -69,5 +69,10 @@
   <g fill="#E8C98F" opacity=".78">
     <circle cx="1530" cy="80" r="1.6"/><circle cx="1408" cy="335" r="1.6"/>
     <circle cx="690" cy="74" r="1.4"/><circle cx="1180" cy="348" r="1.4"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="930" y="158" fill="#F0D39A" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" letter-spacing="9">HVERDAGSBLIK</text>
+    <text x="926" y="242" fill="#F7EEDC" font-family="Georgia, DejaVu Serif, serif" font-size="71" letter-spacing="1">Software <tspan fill="#F0D39A" font-style="italic">&amp;</tspan> Law</text>
+    <path d="M805 284H905 M945 284H1045 M918 284l7 -7 7 7 -7 7Z" stroke="#F0D39A" stroke-width="1.35" fill="none" opacity=".8"/>
   </g>
 </svg>
