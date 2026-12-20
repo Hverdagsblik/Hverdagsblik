@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="504" viewBox="0 0 1600 504" role="img" aria-labelledby="title dates">
 <title id="title">GitHub activity · 2026 · Through 20 Dec 2026</title>
-<desc id="dates">Active dates: 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20.</desc>
+<desc id="dates">Relative activity by date: 2026-12-07 (Low), 2026-12-08 (Low), 2026-12-09 (High), 2026-12-10 (High), 2026-12-11 (Very high), 2026-12-12 (High), 2026-12-13 (Very high), 2026-12-14 (Moderate), 2026-12-15 (High), 2026-12-16 (Low), 2026-12-17 (High), 2026-12-18 (Moderate), 2026-12-19 (Low), 2026-12-20 (High).</desc>
 <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#F7F1E6"/><stop offset=".52" stop-color="#E3E9E5"/><stop offset="1" stop-color="#F5EEDF"/>
@@ -34,371 +34,371 @@
 <text x="69" y="315">Fri</text>
 <text x="69" y="367">Sun</text>
 <text x="139.0" y="174">Jan</text>
-<rect data-date="2026-01-01" x="139.0" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-02" x="139.0" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-03" x="139.0" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-04" x="139.0" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-05" x="165.2" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-06" x="165.2" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-07" x="165.2" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-08" x="165.2" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-09" x="165.2" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-10" x="165.2" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-11" x="165.2" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-12" x="191.4" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-13" x="191.4" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-14" x="191.4" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-15" x="191.4" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-16" x="191.4" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-17" x="191.4" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-18" x="191.4" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-19" x="217.6" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-20" x="217.6" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-21" x="217.6" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-22" x="217.6" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-23" x="217.6" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-24" x="217.6" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-25" x="217.6" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-26" x="243.8" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-27" x="243.8" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-28" x="243.8" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-29" x="243.8" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-30" x="243.8" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-01-31" x="243.8" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
+<rect data-date="2026-01-01" x="139.0" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-02" x="139.0" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-03" x="139.0" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-04" x="139.0" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-05" x="165.2" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-06" x="165.2" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-07" x="165.2" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-08" x="165.2" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-09" x="165.2" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-10" x="165.2" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-11" x="165.2" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-12" x="191.4" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-13" x="191.4" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-14" x="191.4" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-15" x="191.4" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-16" x="191.4" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-17" x="191.4" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-18" x="191.4" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-19" x="217.6" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-20" x="217.6" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-21" x="217.6" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-22" x="217.6" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-23" x="217.6" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-24" x="217.6" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-25" x="217.6" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-26" x="243.8" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-27" x="243.8" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-28" x="243.8" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-29" x="243.8" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-30" x="243.8" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-01-31" x="243.8" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
 <text x="243.8" y="174">Feb</text>
-<rect data-date="2026-02-01" x="243.8" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-02" x="270.0" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-03" x="270.0" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-04" x="270.0" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-05" x="270.0" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-06" x="270.0" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-07" x="270.0" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-08" x="270.0" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-09" x="296.2" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-10" x="296.2" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-11" x="296.2" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-12" x="296.2" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-13" x="296.2" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-14" x="296.2" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-15" x="296.2" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-16" x="322.5" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-17" x="322.5" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-18" x="322.5" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-19" x="322.5" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-20" x="322.5" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-21" x="322.5" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-22" x="322.5" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-23" x="348.7" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-24" x="348.7" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-25" x="348.7" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-26" x="348.7" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-27" x="348.7" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-02-28" x="348.7" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
+<rect data-date="2026-02-01" x="243.8" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-02" x="270.0" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-03" x="270.0" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-04" x="270.0" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-05" x="270.0" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-06" x="270.0" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-07" x="270.0" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-08" x="270.0" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-09" x="296.2" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-10" x="296.2" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-11" x="296.2" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-12" x="296.2" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-13" x="296.2" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-14" x="296.2" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-15" x="296.2" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-16" x="322.5" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-17" x="322.5" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-18" x="322.5" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-19" x="322.5" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-20" x="322.5" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-21" x="322.5" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-22" x="322.5" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-23" x="348.7" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-24" x="348.7" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-25" x="348.7" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-26" x="348.7" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-27" x="348.7" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-02-28" x="348.7" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
 <text x="348.7" y="174">Mar</text>
-<rect data-date="2026-03-01" x="348.7" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-02" x="374.9" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-03" x="374.9" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-04" x="374.9" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-05" x="374.9" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-06" x="374.9" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-07" x="374.9" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-08" x="374.9" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-09" x="401.1" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-10" x="401.1" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-11" x="401.1" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-12" x="401.1" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-13" x="401.1" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-14" x="401.1" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-15" x="401.1" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-16" x="427.3" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-17" x="427.3" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-18" x="427.3" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-19" x="427.3" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-20" x="427.3" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-21" x="427.3" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-22" x="427.3" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-23" x="453.5" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-24" x="453.5" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-25" x="453.5" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-26" x="453.5" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-27" x="453.5" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-28" x="453.5" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-29" x="453.5" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-30" x="479.7" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-03-31" x="479.7" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
+<rect data-date="2026-03-01" x="348.7" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-02" x="374.9" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-03" x="374.9" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-04" x="374.9" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-05" x="374.9" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-06" x="374.9" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-07" x="374.9" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-08" x="374.9" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-09" x="401.1" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-10" x="401.1" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-11" x="401.1" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-12" x="401.1" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-13" x="401.1" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-14" x="401.1" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-15" x="401.1" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-16" x="427.3" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-17" x="427.3" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-18" x="427.3" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-19" x="427.3" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-20" x="427.3" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-21" x="427.3" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-22" x="427.3" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-23" x="453.5" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-24" x="453.5" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-25" x="453.5" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-26" x="453.5" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-27" x="453.5" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-28" x="453.5" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-29" x="453.5" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-30" x="479.7" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-03-31" x="479.7" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
 <text x="479.7" y="174">Apr</text>
-<rect data-date="2026-04-01" x="479.7" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-02" x="479.7" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-03" x="479.7" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-04" x="479.7" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-05" x="479.7" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-06" x="505.9" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-07" x="505.9" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-08" x="505.9" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-09" x="505.9" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-10" x="505.9" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-11" x="505.9" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-12" x="505.9" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-13" x="532.1" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-14" x="532.1" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-15" x="532.1" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-16" x="532.1" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-17" x="532.1" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-18" x="532.1" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-19" x="532.1" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-20" x="558.3" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-21" x="558.3" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-22" x="558.3" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-23" x="558.3" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-24" x="558.3" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-25" x="558.3" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-26" x="558.3" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-27" x="584.5" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-28" x="584.5" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-29" x="584.5" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-04-30" x="584.5" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
+<rect data-date="2026-04-01" x="479.7" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-02" x="479.7" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-03" x="479.7" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-04" x="479.7" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-05" x="479.7" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-06" x="505.9" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-07" x="505.9" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-08" x="505.9" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-09" x="505.9" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-10" x="505.9" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-11" x="505.9" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-12" x="505.9" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-13" x="532.1" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-14" x="532.1" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-15" x="532.1" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-16" x="532.1" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-17" x="532.1" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-18" x="532.1" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-19" x="532.1" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-20" x="558.3" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-21" x="558.3" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-22" x="558.3" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-23" x="558.3" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-24" x="558.3" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-25" x="558.3" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-26" x="558.3" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-27" x="584.5" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-28" x="584.5" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-29" x="584.5" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-04-30" x="584.5" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
 <text x="584.5" y="174">May</text>
-<rect data-date="2026-05-01" x="584.5" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-02" x="584.5" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-03" x="584.5" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-04" x="610.7" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-05" x="610.7" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-06" x="610.7" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-07" x="610.7" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-08" x="610.7" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-09" x="610.7" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-10" x="610.7" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-11" x="636.9" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-12" x="636.9" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-13" x="636.9" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-14" x="636.9" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-15" x="636.9" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-16" x="636.9" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-17" x="636.9" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-18" x="663.2" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-19" x="663.2" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-20" x="663.2" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-21" x="663.2" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-22" x="663.2" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-23" x="663.2" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-24" x="663.2" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-25" x="689.4" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-26" x="689.4" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-27" x="689.4" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-28" x="689.4" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-29" x="689.4" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-30" x="689.4" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-05-31" x="689.4" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
+<rect data-date="2026-05-01" x="584.5" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-02" x="584.5" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-03" x="584.5" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-04" x="610.7" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-05" x="610.7" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-06" x="610.7" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-07" x="610.7" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-08" x="610.7" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-09" x="610.7" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-10" x="610.7" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-11" x="636.9" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-12" x="636.9" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-13" x="636.9" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-14" x="636.9" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-15" x="636.9" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-16" x="636.9" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-17" x="636.9" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-18" x="663.2" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-19" x="663.2" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-20" x="663.2" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-21" x="663.2" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-22" x="663.2" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-23" x="663.2" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-24" x="663.2" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-25" x="689.4" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-26" x="689.4" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-27" x="689.4" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-28" x="689.4" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-29" x="689.4" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-30" x="689.4" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-05-31" x="689.4" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
 <text x="715.6" y="174">Jun</text>
-<rect data-date="2026-06-01" x="715.6" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-02" x="715.6" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-03" x="715.6" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-04" x="715.6" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-05" x="715.6" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-06" x="715.6" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-07" x="715.6" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-08" x="741.8" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-09" x="741.8" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-10" x="741.8" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-11" x="741.8" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-12" x="741.8" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-13" x="741.8" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-14" x="741.8" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-15" x="768.0" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-16" x="768.0" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-17" x="768.0" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-18" x="768.0" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-19" x="768.0" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-20" x="768.0" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-21" x="768.0" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-22" x="794.2" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-23" x="794.2" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-24" x="794.2" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-25" x="794.2" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-26" x="794.2" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-27" x="794.2" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-28" x="794.2" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-29" x="820.4" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-06-30" x="820.4" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
+<rect data-date="2026-06-01" x="715.6" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-02" x="715.6" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-03" x="715.6" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-04" x="715.6" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-05" x="715.6" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-06" x="715.6" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-07" x="715.6" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-08" x="741.8" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-09" x="741.8" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-10" x="741.8" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-11" x="741.8" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-12" x="741.8" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-13" x="741.8" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-14" x="741.8" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-15" x="768.0" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-16" x="768.0" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-17" x="768.0" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-18" x="768.0" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-19" x="768.0" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-20" x="768.0" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-21" x="768.0" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-22" x="794.2" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-23" x="794.2" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-24" x="794.2" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-25" x="794.2" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-26" x="794.2" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-27" x="794.2" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-28" x="794.2" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-29" x="820.4" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-06-30" x="820.4" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
 <text x="820.4" y="174">Jul</text>
-<rect data-date="2026-07-01" x="820.4" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-02" x="820.4" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-03" x="820.4" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-04" x="820.4" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-05" x="820.4" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-06" x="846.6" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-07" x="846.6" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-08" x="846.6" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-09" x="846.6" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-10" x="846.6" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-11" x="846.6" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-12" x="846.6" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-13" x="872.8" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-14" x="872.8" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-15" x="872.8" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-16" x="872.8" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-17" x="872.8" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-18" x="872.8" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-19" x="872.8" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-20" x="899.0" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-21" x="899.0" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-22" x="899.0" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-23" x="899.0" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-24" x="899.0" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-25" x="899.0" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-26" x="899.0" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-27" x="925.2" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-28" x="925.2" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-29" x="925.2" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-30" x="925.2" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-07-31" x="925.2" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
+<rect data-date="2026-07-01" x="820.4" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-02" x="820.4" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-03" x="820.4" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-04" x="820.4" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-05" x="820.4" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-06" x="846.6" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-07" x="846.6" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-08" x="846.6" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-09" x="846.6" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-10" x="846.6" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-11" x="846.6" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-12" x="846.6" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-13" x="872.8" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-14" x="872.8" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-15" x="872.8" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-16" x="872.8" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-17" x="872.8" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-18" x="872.8" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-19" x="872.8" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-20" x="899.0" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-21" x="899.0" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-22" x="899.0" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-23" x="899.0" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-24" x="899.0" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-25" x="899.0" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-26" x="899.0" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-27" x="925.2" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-28" x="925.2" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-29" x="925.2" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-30" x="925.2" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-07-31" x="925.2" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
 <text x="925.2" y="174">Aug</text>
-<rect data-date="2026-08-01" x="925.2" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-02" x="925.2" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-03" x="951.4" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-04" x="951.4" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-05" x="951.4" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-06" x="951.4" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-07" x="951.4" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-08" x="951.4" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-09" x="951.4" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-10" x="977.6" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-11" x="977.6" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-12" x="977.6" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-13" x="977.6" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-14" x="977.6" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-15" x="977.6" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-16" x="977.6" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-17" x="1003.8" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-18" x="1003.8" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-19" x="1003.8" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-20" x="1003.8" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-21" x="1003.8" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-22" x="1003.8" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-23" x="1003.8" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-24" x="1030.1" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-25" x="1030.1" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-26" x="1030.1" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-27" x="1030.1" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-28" x="1030.1" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-29" x="1030.1" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-30" x="1030.1" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-08-31" x="1056.3" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
+<rect data-date="2026-08-01" x="925.2" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-02" x="925.2" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-03" x="951.4" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-04" x="951.4" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-05" x="951.4" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-06" x="951.4" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-07" x="951.4" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-08" x="951.4" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-09" x="951.4" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-10" x="977.6" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-11" x="977.6" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-12" x="977.6" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-13" x="977.6" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-14" x="977.6" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-15" x="977.6" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-16" x="977.6" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-17" x="1003.8" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-18" x="1003.8" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-19" x="1003.8" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-20" x="1003.8" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-21" x="1003.8" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-22" x="1003.8" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-23" x="1003.8" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-24" x="1030.1" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-25" x="1030.1" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-26" x="1030.1" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-27" x="1030.1" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-28" x="1030.1" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-29" x="1030.1" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-30" x="1030.1" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-08-31" x="1056.3" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
 <text x="1056.3" y="174">Sep</text>
-<rect data-date="2026-09-01" x="1056.3" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-02" x="1056.3" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-03" x="1056.3" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-04" x="1056.3" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-05" x="1056.3" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-06" x="1056.3" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-07" x="1082.5" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-08" x="1082.5" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-09" x="1082.5" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-10" x="1082.5" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-11" x="1082.5" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-12" x="1082.5" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-13" x="1082.5" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-14" x="1108.7" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-15" x="1108.7" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-16" x="1108.7" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-17" x="1108.7" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-18" x="1108.7" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-19" x="1108.7" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-20" x="1108.7" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-21" x="1134.9" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-22" x="1134.9" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-23" x="1134.9" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-24" x="1134.9" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-25" x="1134.9" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-26" x="1134.9" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-27" x="1134.9" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-28" x="1161.1" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-29" x="1161.1" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-09-30" x="1161.1" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
+<rect data-date="2026-09-01" x="1056.3" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-02" x="1056.3" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-03" x="1056.3" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-04" x="1056.3" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-05" x="1056.3" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-06" x="1056.3" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-07" x="1082.5" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-08" x="1082.5" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-09" x="1082.5" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-10" x="1082.5" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-11" x="1082.5" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-12" x="1082.5" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-13" x="1082.5" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-14" x="1108.7" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-15" x="1108.7" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-16" x="1108.7" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-17" x="1108.7" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-18" x="1108.7" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-19" x="1108.7" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-20" x="1108.7" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-21" x="1134.9" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-22" x="1134.9" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-23" x="1134.9" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-24" x="1134.9" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-25" x="1134.9" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-26" x="1134.9" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-27" x="1134.9" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-28" x="1161.1" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-29" x="1161.1" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-09-30" x="1161.1" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
 <text x="1161.1" y="174">Oct</text>
-<rect data-date="2026-10-01" x="1161.1" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-02" x="1161.1" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-03" x="1161.1" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-04" x="1161.1" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-05" x="1187.3" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-06" x="1187.3" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-07" x="1187.3" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-08" x="1187.3" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-09" x="1187.3" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-10" x="1187.3" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-11" x="1187.3" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-12" x="1213.5" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-13" x="1213.5" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-14" x="1213.5" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-15" x="1213.5" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-16" x="1213.5" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-17" x="1213.5" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-18" x="1213.5" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-19" x="1239.7" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-20" x="1239.7" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-21" x="1239.7" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-22" x="1239.7" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-23" x="1239.7" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-24" x="1239.7" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-25" x="1239.7" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-26" x="1265.9" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-27" x="1265.9" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-28" x="1265.9" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-29" x="1265.9" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-30" x="1265.9" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-10-31" x="1265.9" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
+<rect data-date="2026-10-01" x="1161.1" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-02" x="1161.1" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-03" x="1161.1" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-04" x="1161.1" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-05" x="1187.3" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-06" x="1187.3" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-07" x="1187.3" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-08" x="1187.3" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-09" x="1187.3" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-10" x="1187.3" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-11" x="1187.3" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-12" x="1213.5" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-13" x="1213.5" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-14" x="1213.5" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-15" x="1213.5" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-16" x="1213.5" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-17" x="1213.5" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-18" x="1213.5" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-19" x="1239.7" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-20" x="1239.7" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-21" x="1239.7" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-22" x="1239.7" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-23" x="1239.7" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-24" x="1239.7" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-25" x="1239.7" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-26" x="1265.9" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-27" x="1265.9" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-28" x="1265.9" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-29" x="1265.9" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-30" x="1265.9" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-10-31" x="1265.9" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
 <text x="1265.9" y="174">Nov</text>
-<rect data-date="2026-11-01" x="1265.9" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-02" x="1292.1" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-03" x="1292.1" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-04" x="1292.1" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-05" x="1292.1" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-06" x="1292.1" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-07" x="1292.1" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-08" x="1292.1" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-09" x="1318.3" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-10" x="1318.3" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-11" x="1318.3" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-12" x="1318.3" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-13" x="1318.3" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-14" x="1318.3" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-15" x="1318.3" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-16" x="1344.5" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-17" x="1344.5" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-18" x="1344.5" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-19" x="1344.5" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-20" x="1344.5" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-21" x="1344.5" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-22" x="1344.5" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-23" x="1370.8" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-24" x="1370.8" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-25" x="1370.8" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-26" x="1370.8" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-27" x="1370.8" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-28" x="1370.8" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-29" x="1370.8" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-11-30" x="1397.0" y="193" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
+<rect data-date="2026-11-01" x="1265.9" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-02" x="1292.1" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-03" x="1292.1" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-04" x="1292.1" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-05" x="1292.1" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-06" x="1292.1" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-07" x="1292.1" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-08" x="1292.1" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-09" x="1318.3" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-10" x="1318.3" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-11" x="1318.3" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-12" x="1318.3" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-13" x="1318.3" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-14" x="1318.3" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-15" x="1318.3" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-16" x="1344.5" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-17" x="1344.5" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-18" x="1344.5" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-19" x="1344.5" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-20" x="1344.5" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-21" x="1344.5" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-22" x="1344.5" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-23" x="1370.8" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-24" x="1370.8" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-25" x="1370.8" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-26" x="1370.8" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-27" x="1370.8" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-28" x="1370.8" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-29" x="1370.8" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-11-30" x="1397.0" y="193" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
 <text x="1397.0" y="174">Dec</text>
-<rect data-date="2026-12-01" x="1397.0" y="219" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-12-02" x="1397.0" y="245" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-12-03" x="1397.0" y="271" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-12-04" x="1397.0" y="297" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-12-05" x="1397.0" y="323" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-12-06" x="1397.0" y="349" width="20" height="20" rx="5" fill="currentColor" fill-opacity=".19"></rect>
-<rect data-date="2026-12-07" x="1423.2" y="193" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-07</title></rect>
-<rect data-date="2026-12-08" x="1423.2" y="219" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-08</title></rect>
-<rect data-date="2026-12-09" x="1423.2" y="245" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-09</title></rect>
-<rect data-date="2026-12-10" x="1423.2" y="271" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-10</title></rect>
-<rect data-date="2026-12-11" x="1423.2" y="297" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-11</title></rect>
-<rect data-date="2026-12-12" x="1423.2" y="323" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-12</title></rect>
-<rect data-date="2026-12-13" x="1423.2" y="349" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-13</title></rect>
-<rect data-date="2026-12-14" x="1449.4" y="193" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-14</title></rect>
-<rect data-date="2026-12-15" x="1449.4" y="219" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-15</title></rect>
-<rect data-date="2026-12-16" x="1449.4" y="245" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-16</title></rect>
-<rect data-date="2026-12-17" x="1449.4" y="271" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-17</title></rect>
-<rect data-date="2026-12-18" x="1449.4" y="297" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-18</title></rect>
-<rect data-date="2026-12-19" x="1449.4" y="323" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-19</title></rect>
-<rect data-date="2026-12-20" x="1449.4" y="349" width="20" height="20" rx="5" fill="url(#sun)"><title>2026-12-20</title></rect>
+<rect data-date="2026-12-01" x="1397.0" y="219" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-12-02" x="1397.0" y="245" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-12-03" x="1397.0" y="271" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-12-04" x="1397.0" y="297" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-12-05" x="1397.0" y="323" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-12-06" x="1397.0" y="349" width="20" height="20" rx="5" fill="#D3DBDF"></rect>
+<rect data-date="2026-12-07" x="1423.2" y="193" width="20" height="20" rx="5" fill="#89C5F4"><title>2026-12-07 · Low</title></rect>
+<rect data-date="2026-12-08" x="1423.2" y="219" width="20" height="20" rx="5" fill="#89C5F4"><title>2026-12-08 · Low</title></rect>
+<rect data-date="2026-12-09" x="1423.2" y="245" width="20" height="20" rx="5" fill="#175EA8"><title>2026-12-09 · High</title></rect>
+<rect data-date="2026-12-10" x="1423.2" y="271" width="20" height="20" rx="5" fill="#175EA8"><title>2026-12-10 · High</title></rect>
+<rect data-date="2026-12-11" x="1423.2" y="297" width="20" height="20" rx="5" fill="#0B3166"><title>2026-12-11 · Very high</title></rect>
+<rect data-date="2026-12-12" x="1423.2" y="323" width="20" height="20" rx="5" fill="#175EA8"><title>2026-12-12 · High</title></rect>
+<rect data-date="2026-12-13" x="1423.2" y="349" width="20" height="20" rx="5" fill="#0B3166"><title>2026-12-13 · Very high</title></rect>
+<rect data-date="2026-12-14" x="1449.4" y="193" width="20" height="20" rx="5" fill="#428ED6"><title>2026-12-14 · Moderate</title></rect>
+<rect data-date="2026-12-15" x="1449.4" y="219" width="20" height="20" rx="5" fill="#175EA8"><title>2026-12-15 · High</title></rect>
+<rect data-date="2026-12-16" x="1449.4" y="245" width="20" height="20" rx="5" fill="#89C5F4"><title>2026-12-16 · Low</title></rect>
+<rect data-date="2026-12-17" x="1449.4" y="271" width="20" height="20" rx="5" fill="#175EA8"><title>2026-12-17 · High</title></rect>
+<rect data-date="2026-12-18" x="1449.4" y="297" width="20" height="20" rx="5" fill="#428ED6"><title>2026-12-18 · Moderate</title></rect>
+<rect data-date="2026-12-19" x="1449.4" y="323" width="20" height="20" rx="5" fill="#89C5F4"><title>2026-12-19 · Low</title></rect>
+<rect data-date="2026-12-20" x="1449.4" y="349" width="20" height="20" rx="5" fill="#175EA8"><title>2026-12-20 · High</title></rect>
 <rect data-date="2026-12-21" x="1475.6" y="193" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
 <rect data-date="2026-12-22" x="1475.6" y="219" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
 <rect data-date="2026-12-23" x="1475.6" y="245" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
@@ -411,10 +411,12 @@
 <rect data-date="2026-12-30" x="1501.8" y="245" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
 <rect data-date="2026-12-31" x="1501.8" y="271" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
 <text x="70" y="433">First active 7 Dec 2026</text>
-<g transform="translate(1106 425)">
-<rect y="-10" width="20" height="20" rx="5" fill="url(#sun)"/><text x="32" y="8">Active</text>
-<rect x="129" y="-10" width="20" height="20" rx="5" opacity=".19"/><text x="161" y="8">Inactive</text>
-<rect x="277" y="-10" width="20" height="20" rx="5" fill="none" stroke="#193442" stroke-opacity=".38" stroke-width="1.5"/><text x="309" y="8">Upcoming</text>
+<g transform="translate(1149 425)">
+<text x="-15" y="8" text-anchor="end">Less</text>
+<g id="scale"><rect x="0" y="-10" width="21" height="21" rx="5" fill="#D3DBDF"/><rect x="29" y="-10" width="21" height="21" rx="5" fill="#89C5F4"/><rect x="58" y="-10" width="21" height="21" rx="5" fill="#428ED6"/><rect x="87" y="-10" width="21" height="21" rx="5" fill="#175EA8"/><rect x="116" y="-10" width="21" height="21" rx="5" fill="#0B3166"/></g>
+<text x="153" y="8">More</text>
+<rect x="235" y="-10" width="20" height="20" rx="5" fill="none" stroke="#193442" stroke-opacity=".38" stroke-width="1.5"/>
+<text x="267" y="8">Upcoming</text>
 </g>
 </g>
 </svg>
