@@ -7,3 +7,11 @@
 <p align="center">
   Interested in how law shapes public decisions, protects individual rights and governs the use of technology.
 </p>
+
+<a href="./active-days.txt">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./activity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./activity-light.svg">
+    <img src="./activity-dark.svg" alt="Active days on GitHub. Each gold sun marks one active day. Open the list of dates." width="100%">
+  </picture>
+</a>

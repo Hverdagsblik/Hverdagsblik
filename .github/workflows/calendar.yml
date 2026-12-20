@@ -1,0 +1,40 @@
+name: Active days
+on:
+  schedule:
+    - cron: '37 6,21 * * *'
+      timezone: Europe/Copenhagen
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency: profile-calendar
+
+jobs:
+  refresh:
+    if: github.repository == 'Hverdagsblik/Hverdagsblik' && github.ref == 'refs/heads/main' && !github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the exact public revision
+        run: |
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch -q --depth=1 origin "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+      - name: Test date boundaries and privacy
+        run: python3 -m unittest -v
+      - name: Read and validate the personal calendar
+        env:
+          PROFILE_READ: ${{ secrets.PROFILE_READ }}
+        run: python3 activity.py
+      - name: Publish only the calendar as GitHub Actions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- active-days.txt activity-dark.svg activity-light.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm 'Refresh active days'
+          gh auth setup-git
+          git push origin HEAD:main
