@@ -15,19 +15,28 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Check out the exact public revision
+      - name: Check that the queued revision is still current
+        id: source
         run: |
           git init -q
           git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
-          git fetch -q --depth=1 origin "$GITHUB_SHA"
+          git fetch -q --depth=1 origin refs/heads/main
+          if [ "$(git rev-parse FETCH_HEAD)" != "$GITHUB_SHA" ]; then
+            echo "A newer revision is on main. Skipping this outdated run."
+            exit 0
+          fi
           git checkout -q --detach FETCH_HEAD
+          echo "current=true" >> "$GITHUB_OUTPUT"
       - name: Test date boundaries and privacy
+        if: steps.source.outputs.current == 'true'
         run: python3 -m unittest -v
       - name: Read and validate the personal calendar
+        if: steps.source.outputs.current == 'true'
         env:
           PROFILE_READ: ${{ secrets.PROFILE_READ }}
         run: python3 activity.py
       - name: Publish only the calendar as GitHub Actions
+        if: steps.source.outputs.current == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -37,4 +46,12 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -qm 'Refresh active days'
           gh auth setup-git
-          git push origin HEAD:main
+          # A concurrent push can still win after checkout. Never overwrite it.
+          if ! LC_ALL=C git push --porcelain origin HEAD:refs/heads/main > "$RUNNER_TEMP/push-result"; then
+            if grep -Eq '^!.*\[rejected\] \((fetch first|non-fast-forward)\)$' "$RUNNER_TEMP/push-result"; then
+              echo "Main changed during this run. Keeping the newer revision."
+              exit 0
+            fi
+            cat "$RUNNER_TEMP/push-result"
+            exit 1
+          fi
