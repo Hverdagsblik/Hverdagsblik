@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="774" viewBox="0 0 900 774" role="img" aria-labelledby="title dates">
-<title id="title">GitHub activity · 2026 · Through 20 Dec 2026</title>
-<desc id="dates">Relative activity by date: 2026-12-07 (Low), 2026-12-08 (Low), 2026-12-09 (High), 2026-12-10 (High), 2026-12-11 (Very high), 2026-12-12 (High), 2026-12-13 (Very high), 2026-12-14 (Moderate), 2026-12-15 (High), 2026-12-16 (Low), 2026-12-17 (High), 2026-12-18 (Moderate), 2026-12-19 (Low), 2026-12-20 (High).</desc>
+<title id="title">GitHub activity · 2026 · Through 21 Dec 2026</title>
+<desc id="dates">Relative activity by date: 2026-12-07 (Low), 2026-12-08 (Low), 2026-12-09 (High), 2026-12-10 (High), 2026-12-11 (Very high), 2026-12-12 (High), 2026-12-13 (Very high), 2026-12-14 (Moderate), 2026-12-15 (High), 2026-12-16 (Low), 2026-12-17 (High), 2026-12-18 (Moderate), 2026-12-19 (Low), 2026-12-20 (Very high), 2026-12-21 (Low).</desc>
 <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#F7F1E6"/><stop offset=".52" stop-color="#E3E9E5"/><stop offset="1" stop-color="#F5EEDF"/>
@@ -401,8 +401,8 @@
 <rect data-date="2026-12-17" x="751.4" y="541" width="20" height="20" rx="5" fill="#175EA8"><title>2026-12-17 · High</title></rect>
 <rect data-date="2026-12-18" x="751.4" y="567" width="20" height="20" rx="5" fill="#428ED6"><title>2026-12-18 · Moderate</title></rect>
 <rect data-date="2026-12-19" x="751.4" y="593" width="20" height="20" rx="5" fill="#89C5F4"><title>2026-12-19 · Low</title></rect>
-<rect data-date="2026-12-20" x="751.4" y="619" width="20" height="20" rx="5" fill="#175EA8"><title>2026-12-20 · High</title></rect>
-<rect data-date="2026-12-21" x="777.0" y="463" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
+<rect data-date="2026-12-20" x="751.4" y="619" width="20" height="20" rx="5" fill="#0B3166"><title>2026-12-20 · Very high</title></rect>
+<rect data-date="2026-12-21" x="777.0" y="463" width="20" height="20" rx="5" fill="#89C5F4"><title>2026-12-21 · Low</title></rect>
 <rect data-date="2026-12-22" x="777.0" y="489" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
 <rect data-date="2026-12-23" x="777.0" y="515" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
 <rect data-date="2026-12-24" x="777.0" y="541" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
