@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="774" viewBox="0 0 900 774" role="img" aria-labelledby="title dates">
-<title id="title">GitHub activity · 2026 · Through 23 Dec 2026</title>
+<title id="title">GitHub activity · 2026 · Through 24 Dec 2026</title>
 <desc id="dates">Relative activity by date: 2026-12-07 (Low), 2026-12-08 (Low), 2026-12-09 (High), 2026-12-10 (High), 2026-12-11 (Very high), 2026-12-12 (High), 2026-12-13 (Very high), 2026-12-14 (Low), 2026-12-15 (Moderate), 2026-12-16 (Low), 2026-12-17 (High), 2026-12-18 (Moderate), 2026-12-19 (Low), 2026-12-20 (High), 2026-12-21 (Very high), 2026-12-22 (Very high).</desc>
 <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
@@ -405,7 +405,7 @@
 <rect data-date="2026-12-21" x="777.0" y="463" width="20" height="20" rx="5" fill="#C6ECFF"><title>2026-12-21 · Very high</title></rect>
 <rect data-date="2026-12-22" x="777.0" y="489" width="20" height="20" rx="5" fill="#C6ECFF"><title>2026-12-22 · Very high</title></rect>
 <rect data-date="2026-12-23" x="777.0" y="515" width="20" height="20" rx="5" fill="#223746"></rect>
-<rect data-date="2026-12-24" x="777.0" y="541" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
+<rect data-date="2026-12-24" x="777.0" y="541" width="20" height="20" rx="5" fill="#223746"></rect>
 <rect data-date="2026-12-25" x="777.0" y="567" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
 <rect data-date="2026-12-26" x="777.0" y="593" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
 <rect data-date="2026-12-27" x="777.0" y="619" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
