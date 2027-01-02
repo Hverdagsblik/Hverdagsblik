@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="504" viewBox="0 0 1600 504" role="img" aria-labelledby="title dates">
-<title id="title">GitHub activity · Feb 2026 – Jan 2027 · Through 1 Jan 2027</title>
-<desc id="dates">Relative activity by date: 2026-12-07 (Low), 2026-12-08 (Low), 2026-12-09 (Moderate), 2026-12-10 (Moderate), 2026-12-11 (High), 2026-12-12 (High), 2026-12-13 (Very high), 2026-12-14 (Low), 2026-12-15 (Moderate), 2026-12-16 (Low), 2026-12-17 (High), 2026-12-18 (Moderate), 2026-12-19 (Low), 2026-12-20 (High), 2026-12-21 (Very high), 2026-12-22 (Very high), 2026-12-23 (Moderate), 2026-12-24 (Moderate), 2026-12-25 (High), 2026-12-26 (High), 2026-12-27 (Very high), 2026-12-28 (High), 2026-12-29 (High), 2026-12-30 (Low), 2026-12-31 (Low), 2027-01-01 (Low).</desc>
+<title id="title">GitHub activity · Feb 2026 – Jan 2027 · Through 2 Jan 2027</title>
+<desc id="dates">Relative activity by date: 2026-12-07 (Low), 2026-12-08 (Low), 2026-12-09 (Moderate), 2026-12-10 (Moderate), 2026-12-11 (High), 2026-12-12 (High), 2026-12-13 (Very high), 2026-12-14 (Low), 2026-12-15 (Moderate), 2026-12-16 (Low), 2026-12-17 (High), 2026-12-18 (Moderate), 2026-12-19 (Low), 2026-12-20 (High), 2026-12-21 (Very high), 2026-12-22 (Very high), 2026-12-23 (Moderate), 2026-12-24 (Moderate), 2026-12-25 (High), 2026-12-26 (High), 2026-12-27 (Very high), 2026-12-28 (High), 2026-12-29 (High), 2026-12-30 (Low), 2026-12-31 (Low), 2027-01-01 (Low), 2027-01-02 (Low).</desc>
 <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#061521"/><stop offset=".52" stop-color="#10293A"/><stop offset="1" stop-color="#071724"/>
@@ -380,7 +380,7 @@
 <rect data-date="2026-12-31" x="1397.0" y="271" width="20" height="20" rx="5" fill="#155B9D"><title>2026-12-31 · Low</title></rect>
 <text x="1397.0" y="174">Jan</text>
 <rect data-date="2027-01-01" x="1397.0" y="297" width="20" height="20" rx="5" fill="#155B9D"><title>2027-01-01 · Low</title></rect>
-<rect data-date="2027-01-02" x="1397.0" y="323" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
+<rect data-date="2027-01-02" x="1397.0" y="323" width="20" height="20" rx="5" fill="#155B9D"><title>2027-01-02 · Low</title></rect>
 <rect data-date="2027-01-03" x="1397.0" y="349" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
 <rect data-date="2027-01-04" x="1423.2" y="193" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
 <rect data-date="2027-01-05" x="1423.2" y="219" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.5"></rect>
